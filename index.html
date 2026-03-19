@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <style>
+        :root {
+            --bg-color: #0c0e12;
+            --point-gold: #d4af37;
+            --point-red: #8b0000;
+            --text-light: #e2e8f0;
+            --korean-font: 'Noto Serif KR', serif;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-light);
+            font-family: var(--korean-font);
+            overflow-x: hidden;
+        }
+
+        /* 전통 문양 배경 */
+        .tradition-bg {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-image: url('https://www.transparenttextures.com/patterns/pinstriped-suit.png'); /* 창살 느낌 */
+            opacity: 0.1;
+            z-index: -1;
+        }
+
+        /* 히어로 섹션 */
+        .hero {
+            position: relative;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            border-bottom: 5px solid var(--point-gold);
+            background: radial-gradient(circle, #1e293b 0%, #0c0e12 100%);
+        }
+
+        .mystic-symbol {
+            font-size: 5rem;
+            margin-bottom: 20px;
+            text-shadow: 0 0 20px var(--point-gold);
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            letter-spacing: 5px;
+            color: var(--point-gold);
+            margin: 10px 0;
+        }
+
+        /* 호랑이와 용 장식 */
+        .guardian {
+            position: absolute;
+            width: 400px;
+            opacity: 0.3;
+            pointer-events: none;
+        }
+        .tiger { left: 5%; top: 20%; transform: rotate(-10deg); }
+        .dragon { right: 5%; bottom: 20%; transform: rotate(10deg); }
+
+        /* 검색 섹션 */
+        .search-container {
+            margin-top: 40px;
+            width: 80%;
+            max-width: 600px;
+        }
+
+        .search-input {
+            width: 100%;
+            padding: 15px 25px;
+            background: rgba(255, 255, 255, 0.05);
+            border: 2px solid var(--point-gold);
+            color: white;
+            font-size: 1.2rem;
+            border-radius: 50px;
+            outline: none;
+        }
+
+        /* 콘텐츠 리스트 */
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            padding: 100px 10% ;
+            background: #111;
+        }
+
+        .card {
+            background: #1a1a1a;
+            border: 1px solid #333;
+            padding: 30px;
+            transition: 0.3s;
+            position: relative;
+        }
+
+        .card:hover {
+            border-color: var(--point-gold);
+            transform: translateY(-10px);
+        }
+
+        .card h3 { color: var(--point-gold); }
+
+        footer {
+            text-align: center;
+            padding: 50px;
+            font-size: 0.9rem;
+            border-top: 1px solid #333;
+        }
+    </style>
+</head>
+<body>
+
+<div class="tradition-bg"></div>
+
+<section class="hero">
+    <div class="guardian tiger">🐅 </div>
+    <div class="guardian dragon">🐉 </div>
+
+    <div class="mystic-symbol">🔮</div>
+    <h1>천년의 꿈 해설소</h1>
+    <p>하늘의 기운과 땅의 지혜로 당신의 밤을 풀이합니다.</p>
+
+    <div class="search-container">
+        <input type="text" class="search-input" placeholder="어젯밤 꿈속의 단어를 입력하세요 (예: 호랑이, 황금, 바다)">
+    </div>
+</section>
+
+<main class="content-grid">
+    <div class="card">
+        <h3>🐯 맹수 태몽 해설</h3>
+        <p>호랑이가 집안으로 들어오거나 용이 승천하는 꿈은 장차 큰 인물이 될 아이를 상징합니다. 권세와 명예를 뜻하는 길몽 위주로 정리되어 있습니다.</p>
+    </div>
+    <div class="card">
+        <h3>🐲 용과 승천의 비밀</h3>
+        <p>용은 최고의 권위를 상징합니다. 여의주를 물거나 비바람을 일으키는 꿈 등 상황별 108가지 해설을 확인하세요.</p>
+    </div>
+    <div class="card">
+        <h3>🌙 십장생 꿈풀이</h3>
+        <p>거북이, 소나무, 학 등이 등장하는 건강과 장수에 관한 꿈들을 전통적인 관점에서 깊이 있게 다룹니다.</p>
+    </div>
+    </main>
+
+<footer>
+    <p>&copy; 2026 천년의 꿈 해설소. All Rights Reserved.</p>
+    <p style="color: #666; margin-top: 10px;">
+        ※ 본 사이트의 정보는 틀릴 수 있고 변경될 수 있으므로, 정확한 정보는 반드시 공식 페이지나 전문가를 통해 재확인하시기 바랍니다.
+    </p>
+</footer>
+
+</body>
+</html>
