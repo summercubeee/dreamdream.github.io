@@ -1,0 +1,11 @@
+# dreamdream.github.io
+
+> dreamdream.github.io
+
+이 사이트는 공식 기관·운영사가 아닌 비공식 안내 사이트입니다. 글마다 기준일과 공식 안내 확인 방법을 적어 두었습니다.
+사이트맵: https://dreamdream.github.io/sitemap.xml
+갱신: 2026-11-20
+
+## 안내 글
+
+- [천년의 꿈 해설소](https://dreamdream.github.io/)
